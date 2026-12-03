@@ -70,11 +70,15 @@ with tab1:
         st.video("https://youtu.be/ciBH8v1R3wo")
         hien_thi_file_word("tai_lieu_hat_then.docx")
         st.write("📸 **Hình ảnh và Quét mã QR để nghe bài hát Lời Bác Hồ:**")
-        cols = st.columns(7)
-        for i, c in enumerate(cols, 1):
-            with c:
+        cols = st.columns(6)
+# 5 cột đầu hiển thị ng1.jpg đến ng5.jpg
+        for i in range(1, 6):
+            with cols[i - 1]:
                 st.image(f"ng{i}.jpg", caption=f"Ảnh {i}", use_container_width=True)
 
+# Cột thứ 6 hiển thị ảnh mã QR (nhớ up file này lên GitHub nhé)
+        with cols[5]:
+            st.image("ng6.png", caption="QR Bài hát Lời Bác Hồ", use_container_width=True)
     with tab_tay_1:
         st.subheader("🌾 Nội dung Tiếng Tày - Việt")
         st.write("🎬 **5 Video:**")
