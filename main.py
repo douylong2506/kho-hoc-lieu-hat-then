@@ -104,7 +104,6 @@ with tab2:
         st.video("https://youtu.be/lUofhKpwe3w")
         st.video("https://youtu.be/5a7uMVPboKs")
         st.video("https://youtu.be/Z6x8P5QEPTM")
-        st.video("")
         cols = st.columns(5)
         for i, c in enumerate(cols, 1):
             with c:
