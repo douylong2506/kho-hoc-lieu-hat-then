@@ -1,5 +1,5 @@
 import streamlit as st
-
+from docx import Document
 # 1. CẤU HÌNH TRANG WEB
 st.set_page_config(
     page_title="Không gian văn hóa số hát then đàn tính",
@@ -30,6 +30,13 @@ st.markdown("""
     </style>
     """, unsafe_allow_html=True)
 
+def hien_thi_file_word(duong_dan_file):
+    doc = Document(duong_dan_file)
+    for para in doc.paragraphs:
+        if para.text.strip():  # Bỏ qua các dòng trống
+            st.write(para.text)
+
+
 # 2. TIÊU ĐỀ CHÍNH
 st.title("🌾 Không gian văn hóa số hát then đàn tính")
 st.caption("Sản phẩm Chuyển đổi số bảo tồn và phát huy giá trị di sản văn hóa dân tộc")
@@ -59,8 +66,11 @@ with tab1:
         st.video("https://youtu.be/EUIonaSRYoQ")
         st.video("https://youtu.be/PSyExFe-dEU")
         st.video("https://youtu.be/0D8OQoj4IEM")
-        st.write("📸 **5 Hình ảnh:**")
-        cols = st.columns(5)
+        st.video("https://youtu.be/Fs7pu4EW6jI")
+        st.video("https://youtu.be/ciBH8v1R3wo")
+        hien_thi_file_word("tai_lieu_hat_then.docx")
+        st.write("📸 **Hình ảnh và Quét mã QR để nghe bài hát Lời Bác Hồ:**")
+        cols = st.columns(6)
         for i, c in enumerate(cols, 1):
             with c:
                 st.image(f"ng{i}.jpg", caption=f"Ảnh {i}", use_container_width=True)
@@ -79,7 +89,8 @@ with tab1:
         st.write("📸 **5 Hình ảnh:**")
         cols = st.columns(5)
         for i, c in enumerate(cols, 1):
-            with c: st.image(LINK_ANH_MAU, caption=f"Ảnh {i}")
+            with c:
+                st.image(f"ng{i}.jpg", caption=f"Ảnh {i}", use_container_width=True)
 
 # ==============================================================================
 # HỘP 2: TRẢI NGHIỆM & PHỎNG VẤN
