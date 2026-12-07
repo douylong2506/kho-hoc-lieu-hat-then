@@ -59,11 +59,12 @@ LINK_ANH_MAU = "https://via.placeholder.com/500x300.png?text=Hinh+Anh+Thuc+Te"
 # ==============================================================================
 with tab1:
     st.header("🎵 Giới thiệu")
-    tab_anh_1, tab_tay_1 = st.tabs(["Anh(English) - Việt", "Tày - Việt hiện chưa cập nhật"])
+    tab_anh_1, tab_tay_1 = st.tabs(["Anh(English) - Việt", "Tày - Việt"])
 
     with tab_anh_1:
         st.subheader("Nội dung Song ngữ Anh - Việt")
-        st.video("https://youtu.be/EUIonaSRYoQ")
+        st.video("https://youtu.be/_z37q2noU6E")
+        st.video("https://youtu.be/m6zJPR6N-p4")
         st.video("https://youtu.be/PSyExFe-dEU")
         st.video("https://youtu.be/0D8OQoj4IEM")
         st.video("https://youtu.be/Fs7pu4EW6jI")
