@@ -62,6 +62,7 @@ with tab1:
     tab_anh_1, tab_tay_1 = st.tabs(["Anh(English) - Việt", "Tày - Việt"])
 
     with tab_anh_1:
+        hien_thi_file_word("tai_lieu_hat_then.docx")
         st.subheader("Nội dung Song ngữ Anh - Việt")
         st.video("https://youtu.be/_z37q2noU6E")
         st.video("https://youtu.be/m6zJPR6N-p4")
@@ -69,7 +70,7 @@ with tab1:
         st.video("https://youtu.be/0D8OQoj4IEM")
         st.video("https://youtu.be/Fs7pu4EW6jI")
         st.video("https://youtu.be/ciBH8v1R3wo")
-        hien_thi_file_word("tai_lieu_hat_then.docx")
+        
         st.write("📸 **Hình ảnh và Quét mã QR để nghe bài hát Lời Bác Hồ:**")
         cols = st.columns(6)
 # 5 cột đầu hiển thị ng1.jpg đến ng5.jpg
